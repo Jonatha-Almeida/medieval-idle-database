@@ -1,0 +1,1424 @@
+{
+  "craftRules": {
+    "$typeName": "leveling.v1.CraftRules",
+    "protectQuality": 80,
+    "protectRarity": "epico",
+    "rarityStepQuality": 5,
+    "gradeTops": [
+      39,
+      69,
+      89,
+      100
+    ],
+    "queueOrders": 0,
+    "queueMaxCount": 100000,
+    "stations": [
+      {
+        "$typeName": "leveling.v1.StationDef",
+        "station": "forja",
+        "levels": [
+          {
+            "$typeName": "leveling.v1.StationDef.Level",
+            "level": 2,
+            "gold": "500",
+            "materials": [
+              {
+                "$typeName": "leveling.v1.StationDef.Material",
+                "itemId": "lingote-ferro",
+                "qty": 10
+              }
+            ]
+          },
+          {
+            "$typeName": "leveling.v1.StationDef.Level",
+            "level": 3,
+            "gold": "2000",
+            "materials": [
+              {
+                "$typeName": "leveling.v1.StationDef.Material",
+                "itemId": "lamina-ferro",
+                "qty": 5
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "$typeName": "leveling.v1.StationDef",
+        "station": "cozinha",
+        "levels": [
+          {
+            "$typeName": "leveling.v1.StationDef.Level",
+            "level": 2,
+            "gold": "500",
+            "materials": [
+              {
+                "$typeName": "leveling.v1.StationDef.Material",
+                "itemId": "carne-de-caca",
+                "qty": 10
+              },
+              {
+                "$typeName": "leveling.v1.StationDef.Material",
+                "itemId": "erva-doce",
+                "qty": 10
+              }
+            ]
+          },
+          {
+            "$typeName": "leveling.v1.StationDef.Level",
+            "level": 3,
+            "gold": "2000",
+            "materials": [
+              {
+                "$typeName": "leveling.v1.StationDef.Material",
+                "itemId": "torta-do-cacador",
+                "qty": 5
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "$typeName": "leveling.v1.StationDef",
+        "station": "bancada",
+        "levels": [
+          {
+            "$typeName": "leveling.v1.StationDef.Level",
+            "level": 2,
+            "gold": "500",
+            "materials": [
+              {
+                "$typeName": "leveling.v1.StationDef.Material",
+                "itemId": "tabua",
+                "qty": 10
+              }
+            ]
+          },
+          {
+            "$typeName": "leveling.v1.StationDef.Level",
+            "level": 3,
+            "gold": "2000",
+            "materials": [
+              {
+                "$typeName": "leveling.v1.StationDef.Material",
+                "itemId": "haste-madeira",
+                "qty": 5
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "$typeName": "leveling.v1.StationDef",
+        "station": "alquimia",
+        "levels": [
+          {
+            "$typeName": "leveling.v1.StationDef.Level",
+            "level": 2,
+            "gold": "500",
+            "materials": [
+              {
+                "$typeName": "leveling.v1.StationDef.Material",
+                "itemId": "oleo-de-peixe",
+                "qty": 10
+              }
+            ]
+          },
+          {
+            "$typeName": "leveling.v1.StationDef.Level",
+            "level": 3,
+            "gold": "2000",
+            "materials": [
+              {
+                "$typeName": "leveling.v1.StationDef.Material",
+                "itemId": "elixir-forca",
+                "qty": 5
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "$typeName": "leveling.v1.StationDef",
+        "station": "tear",
+        "levels": [
+          {
+            "$typeName": "leveling.v1.StationDef.Level",
+            "level": 2,
+            "gold": "500",
+            "materials": [
+              {
+                "$typeName": "leveling.v1.StationDef.Material",
+                "itemId": "linha",
+                "qty": 10
+              }
+            ]
+          },
+          {
+            "$typeName": "leveling.v1.StationDef.Level",
+            "level": 3,
+            "gold": "2000",
+            "materials": [
+              {
+                "$typeName": "leveling.v1.StationDef.Material",
+                "itemId": "tecido",
+                "qty": 5
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "$typeName": "leveling.v1.StationDef",
+        "station": "joalheria",
+        "levels": [
+          {
+            "$typeName": "leveling.v1.StationDef.Level",
+            "level": 2,
+            "gold": "500",
+            "materials": [
+              {
+                "$typeName": "leveling.v1.StationDef.Material",
+                "itemId": "engaste-ferro",
+                "qty": 10
+              }
+            ]
+          },
+          {
+            "$typeName": "leveling.v1.StationDef.Level",
+            "level": 3,
+            "gold": "2000",
+            "materials": [
+              {
+                "$typeName": "leveling.v1.StationDef.Material",
+                "itemId": "gema-lapidada",
+                "qty": 5
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "$typeName": "leveling.v1.StationDef",
+        "station": "altar",
+        "levels": [
+          {
+            "$typeName": "leveling.v1.StationDef.Level",
+            "level": 2,
+            "gold": "500",
+            "materials": [
+              {
+                "$typeName": "leveling.v1.StationDef.Material",
+                "itemId": "essencia-arcana",
+                "qty": 10
+              }
+            ]
+          },
+          {
+            "$typeName": "leveling.v1.StationDef.Level",
+            "level": 3,
+            "gold": "2000",
+            "materials": [
+              {
+                "$typeName": "leveling.v1.StationDef.Material",
+                "itemId": "nucleo-fogo",
+                "qty": 2
+              },
+              {
+                "$typeName": "leveling.v1.StationDef.Material",
+                "itemId": "nucleo-gelo",
+                "qty": 2
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "stationQuality": 1,
+    "tierLevels": [
+      1,
+      10,
+      20,
+      30,
+      40,
+      50,
+      60,
+      70,
+      80,
+      90,
+      100,
+      110,
+      120,
+      130,
+      140,
+      150,
+      160,
+      170,
+      180,
+      190,
+      200,
+      210,
+      220,
+      230,
+      240,
+      250,
+      260,
+      270,
+      280,
+      290,
+      300,
+      310,
+      320,
+      330,
+      340,
+      350,
+      360,
+      370,
+      380,
+      390,
+      400,
+      410,
+      420,
+      430,
+      440,
+      450,
+      460,
+      470,
+      480,
+      490,
+      500
+    ],
+    "masterpiece": {
+      "$typeName": "leveling.v1.CraftRules.Masterpiece",
+      "minQuality": 90,
+      "chancePct": 1,
+      "chancePerLevelPct": 0.04,
+      "statsPct": 10,
+      "extraAffixes": 1,
+      "aboveMax": 50
+    },
+    "dismantle": {
+      "$typeName": "leveling.v1.CraftRules.Dismantle",
+      "unitsPct": 50,
+      "qualityLoss": 10,
+      "noQuality": 40,
+      "goldPct": 10,
+      "xpPct": 0
+    },
+    "enchant": {
+      "$typeName": "leveling.v1.CraftRules.Enchant",
+      "chance": 0.1,
+      "fireSeconds": 3,
+      "firePerSecond": 0.15,
+      "iceSeconds": 2,
+      "iceSlow": 0.3,
+      "poisonSeconds": 4,
+      "poisonPerSecond": 0.12,
+      "lightningDamage": 0.5,
+      "chancePerTier": 0.005,
+      "powerPerTier": 0.1,
+      "chancePerAltarLevel": 0.01,
+      "guardReduction": 0.015,
+      "vitalityRegen": 0.001,
+      "guardCap": 0.2
+    },
+    "durability": {
+      "$typeName": "leveling.v1.CraftRules.Durability",
+      "killsPerWear": 60,
+      "killWear": 1,
+      "deathWear": 20,
+      "fullFrom": 500,
+      "floor": 0.5,
+      "perKit": 1000,
+      "goldPerPctLevel": 4.6,
+      "off": false,
+      "noKits": true,
+      "killGoldPerPct": 3,
+      "autoAtPct": 30
+    },
+    "specialization": {
+      "$typeName": "leveling.v1.SpecializationRules",
+      "maxLevel": 100,
+      "pointsBase": 4,
+      "exponent": 1.5,
+      "pointsPerCraft": 1,
+      "qualityPerLevel": 0.15,
+      "economyPerLevel": 0.002,
+      "economyCap": 0.9,
+      "mastery": [
+        {
+          "$typeName": "leveling.v1.LineMasteryMark",
+          "level": 5,
+          "gold": "1000",
+          "professionXp": 0.1
+        },
+        {
+          "$typeName": "leveling.v1.LineMasteryMark",
+          "level": 10,
+          "gold": "3000",
+          "professionXp": 0.15
+        },
+        {
+          "$typeName": "leveling.v1.LineMasteryMark",
+          "level": 25,
+          "gold": "10000",
+          "professionXp": 0.25
+        },
+        {
+          "$typeName": "leveling.v1.LineMasteryMark",
+          "level": 50,
+          "gold": "35000",
+          "professionXp": 0.35
+        },
+        {
+          "$typeName": "leveling.v1.LineMasteryMark",
+          "level": 100,
+          "gold": "120000",
+          "professionXp": 0.5
+        }
+      ]
+    }
+  },
+  "foodRules": {
+    "$typeName": "leveling.v1.FoodRules",
+    "minutes": 30,
+    "slots": [
+      {
+        "$typeName": "leveling.v1.FoodRules.Slots",
+        "level": 1,
+        "slots": 1
+      },
+      {
+        "$typeName": "leveling.v1.FoodRules.Slots",
+        "level": 40,
+        "slots": 2
+      },
+      {
+        "$typeName": "leveling.v1.FoodRules.Slots",
+        "level": 80,
+        "slots": 3
+      }
+    ],
+    "caps": [
+      {
+        "$typeName": "leveling.v1.FoodEffect",
+        "kind": "ataque",
+        "value": 0.15
+      },
+      {
+        "$typeName": "leveling.v1.FoodEffect",
+        "kind": "defesa",
+        "value": 0.15
+      },
+      {
+        "$typeName": "leveling.v1.FoodEffect",
+        "kind": "vida",
+        "value": 0.15
+      },
+      {
+        "$typeName": "leveling.v1.FoodEffect",
+        "kind": "regenVida",
+        "value": 0.5
+      },
+      {
+        "$typeName": "leveling.v1.FoodEffect",
+        "kind": "regenMana",
+        "value": 0.5
+      },
+      {
+        "$typeName": "leveling.v1.FoodEffect",
+        "kind": "xp",
+        "value": 0.3
+      },
+      {
+        "$typeName": "leveling.v1.FoodEffect",
+        "kind": "material",
+        "value": 0.1
+      },
+      {
+        "$typeName": "leveling.v1.FoodEffect",
+        "kind": "coleta",
+        "value": 0.3
+      }
+    ],
+    "elixirSlots": [
+      {
+        "$typeName": "leveling.v1.FoodRules.Slots",
+        "level": 1,
+        "slots": 1
+      },
+      {
+        "$typeName": "leveling.v1.FoodRules.Slots",
+        "level": 60,
+        "slots": 2
+      }
+    ],
+    "combos": [
+      {
+        "$typeName": "leveling.v1.FoodCombo",
+        "id": "furia",
+        "name": "Fúria",
+        "dish": "espetinho-de-caca",
+        "elixir": "elixir-forca",
+        "effect": {
+          "$typeName": "leveling.v1.FoodEffect",
+          "kind": "ataque",
+          "value": 0.03
+        }
+      },
+      {
+        "$typeName": "leveling.v1.FoodCombo",
+        "id": "folego",
+        "name": "Fôlego",
+        "dish": "peixe-assado",
+        "elixir": "elixir-vigor",
+        "effect": {
+          "$typeName": "leveling.v1.FoodEffect",
+          "kind": "regenVida",
+          "value": 0.2
+        }
+      },
+      {
+        "$typeName": "leveling.v1.FoodCombo",
+        "id": "estudo",
+        "name": "Estudo",
+        "dish": "torta-do-cacador",
+        "elixir": "elixir-sabedoria",
+        "effect": {
+          "$typeName": "leveling.v1.FoodEffect",
+          "kind": "xp",
+          "value": 0.01
+        }
+      }
+    ]
+  },
+  "gatherRules": {
+    "$typeName": "leveling.v1.GatherRules",
+    "tiers": [
+      {
+        "$typeName": "leveling.v1.MaterialTier",
+        "tier": 1,
+        "name": "Bronze",
+        "level": 1,
+        "timeFactor": 1
+      },
+      {
+        "$typeName": "leveling.v1.MaterialTier",
+        "tier": 2,
+        "name": "Ferro",
+        "level": 10,
+        "timeFactor": 1.1
+      },
+      {
+        "$typeName": "leveling.v1.MaterialTier",
+        "tier": 3,
+        "name": "Prata",
+        "level": 20,
+        "timeFactor": 1.2
+      },
+      {
+        "$typeName": "leveling.v1.MaterialTier",
+        "tier": 4,
+        "name": "Ouro",
+        "level": 30,
+        "timeFactor": 1.3
+      },
+      {
+        "$typeName": "leveling.v1.MaterialTier",
+        "tier": 5,
+        "name": "Mithril",
+        "level": 40,
+        "timeFactor": 1.4
+      },
+      {
+        "$typeName": "leveling.v1.MaterialTier",
+        "tier": 6,
+        "name": "Adamante",
+        "level": 50,
+        "timeFactor": 1.5
+      },
+      {
+        "$typeName": "leveling.v1.MaterialTier",
+        "tier": 7,
+        "name": "Obsidiana",
+        "level": 60,
+        "timeFactor": 1.6
+      },
+      {
+        "$typeName": "leveling.v1.MaterialTier",
+        "tier": 8,
+        "name": "Runita",
+        "level": 70,
+        "timeFactor": 1.7
+      },
+      {
+        "$typeName": "leveling.v1.MaterialTier",
+        "tier": 9,
+        "name": "Estelar",
+        "level": 80,
+        "timeFactor": 1.8
+      },
+      {
+        "$typeName": "leveling.v1.MaterialTier",
+        "tier": 10,
+        "name": "Dracônico",
+        "level": 90,
+        "timeFactor": 1.9
+      },
+      {
+        "$typeName": "leveling.v1.MaterialTier",
+        "tier": 11,
+        "name": "Celestial",
+        "level": 100,
+        "timeFactor": 2
+      },
+      {
+        "$typeName": "leveling.v1.MaterialTier",
+        "tier": 12,
+        "name": "Electro",
+        "level": 110,
+        "timeFactor": 2.025
+      },
+      {
+        "$typeName": "leveling.v1.MaterialTier",
+        "tier": 13,
+        "name": "Titânio",
+        "level": 120,
+        "timeFactor": 2.05
+      },
+      {
+        "$typeName": "leveling.v1.MaterialTier",
+        "tier": 14,
+        "name": "Irídio",
+        "level": 130,
+        "timeFactor": 2.075
+      },
+      {
+        "$typeName": "leveling.v1.MaterialTier",
+        "tier": 15,
+        "name": "Tungstênio",
+        "level": 140,
+        "timeFactor": 2.1
+      },
+      {
+        "$typeName": "leveling.v1.MaterialTier",
+        "tier": 16,
+        "name": "Ósmio",
+        "level": 150,
+        "timeFactor": 2.125
+      },
+      {
+        "$typeName": "leveling.v1.MaterialTier",
+        "tier": 17,
+        "name": "Paládio",
+        "level": 160,
+        "timeFactor": 2.15
+      },
+      {
+        "$typeName": "leveling.v1.MaterialTier",
+        "tier": 18,
+        "name": "Ródio",
+        "level": 170,
+        "timeFactor": 2.175
+      },
+      {
+        "$typeName": "leveling.v1.MaterialTier",
+        "tier": 19,
+        "name": "Vulcanita",
+        "level": 180,
+        "timeFactor": 2.2
+      },
+      {
+        "$typeName": "leveling.v1.MaterialTier",
+        "tier": 20,
+        "name": "Glacita",
+        "level": 190,
+        "timeFactor": 2.225
+      },
+      {
+        "$typeName": "leveling.v1.MaterialTier",
+        "tier": 21,
+        "name": "Solarita",
+        "level": 200,
+        "timeFactor": 2.25
+      },
+      {
+        "$typeName": "leveling.v1.MaterialTier",
+        "tier": 22,
+        "name": "Verdantita",
+        "level": 210,
+        "timeFactor": 2.275
+      },
+      {
+        "$typeName": "leveling.v1.MaterialTier",
+        "tier": 23,
+        "name": "Rubrita",
+        "level": 220,
+        "timeFactor": 2.3
+      },
+      {
+        "$typeName": "leveling.v1.MaterialTier",
+        "tier": 24,
+        "name": "Aurorita",
+        "level": 230,
+        "timeFactor": 2.325
+      },
+      {
+        "$typeName": "leveling.v1.MaterialTier",
+        "tier": 25,
+        "name": "Ambarita",
+        "level": 240,
+        "timeFactor": 2.35
+      },
+      {
+        "$typeName": "leveling.v1.MaterialTier",
+        "tier": 26,
+        "name": "Trovonita",
+        "level": 250,
+        "timeFactor": 2.375
+      },
+      {
+        "$typeName": "leveling.v1.MaterialTier",
+        "tier": 27,
+        "name": "Abissita",
+        "level": 260,
+        "timeFactor": 2.4
+      },
+      {
+        "$typeName": "leveling.v1.MaterialTier",
+        "tier": 28,
+        "name": "Lunarita",
+        "level": 270,
+        "timeFactor": 2.425
+      },
+      {
+        "$typeName": "leveling.v1.MaterialTier",
+        "tier": 29,
+        "name": "Eclipsita",
+        "level": 280,
+        "timeFactor": 2.45
+      },
+      {
+        "$typeName": "leveling.v1.MaterialTier",
+        "tier": 30,
+        "name": "Cometita",
+        "level": 290,
+        "timeFactor": 2.475
+      },
+      {
+        "$typeName": "leveling.v1.MaterialTier",
+        "tier": 31,
+        "name": "Nebulita",
+        "level": 300,
+        "timeFactor": 2.5
+      },
+      {
+        "$typeName": "leveling.v1.MaterialTier",
+        "tier": 32,
+        "name": "Zenita",
+        "level": 310,
+        "timeFactor": 2.525
+      },
+      {
+        "$typeName": "leveling.v1.MaterialTier",
+        "tier": 33,
+        "name": "Prismita",
+        "level": 320,
+        "timeFactor": 2.55
+      },
+      {
+        "$typeName": "leveling.v1.MaterialTier",
+        "tier": 34,
+        "name": "Eterita",
+        "level": 330,
+        "timeFactor": 2.575
+      },
+      {
+        "$typeName": "leveling.v1.MaterialTier",
+        "tier": 35,
+        "name": "Quasarita",
+        "level": 340,
+        "timeFactor": 2.6
+      },
+      {
+        "$typeName": "leveling.v1.MaterialTier",
+        "tier": 36,
+        "name": "Pulsarita",
+        "level": 350,
+        "timeFactor": 2.625
+      },
+      {
+        "$typeName": "leveling.v1.MaterialTier",
+        "tier": 37,
+        "name": "Galaxita",
+        "level": 360,
+        "timeFactor": 2.65
+      },
+      {
+        "$typeName": "leveling.v1.MaterialTier",
+        "tier": 38,
+        "name": "Cronita",
+        "level": 370,
+        "timeFactor": 2.675
+      },
+      {
+        "$typeName": "leveling.v1.MaterialTier",
+        "tier": 39,
+        "name": "Espectrita",
+        "level": 380,
+        "timeFactor": 2.7
+      },
+      {
+        "$typeName": "leveling.v1.MaterialTier",
+        "tier": 40,
+        "name": "Sombrita",
+        "level": 390,
+        "timeFactor": 2.725
+      },
+      {
+        "$typeName": "leveling.v1.MaterialTier",
+        "tier": 41,
+        "name": "Luminita",
+        "level": 400,
+        "timeFactor": 2.75
+      },
+      {
+        "$typeName": "leveling.v1.MaterialTier",
+        "tier": 42,
+        "name": "Colossita",
+        "level": 410,
+        "timeFactor": 2.775
+      },
+      {
+        "$typeName": "leveling.v1.MaterialTier",
+        "tier": 43,
+        "name": "Genesita",
+        "level": 420,
+        "timeFactor": 2.8
+      },
+      {
+        "$typeName": "leveling.v1.MaterialTier",
+        "tier": 44,
+        "name": "Ancestrita",
+        "level": 430,
+        "timeFactor": 2.825
+      },
+      {
+        "$typeName": "leveling.v1.MaterialTier",
+        "tier": 45,
+        "name": "Fenixita",
+        "level": 440,
+        "timeFactor": 2.85
+      },
+      {
+        "$typeName": "leveling.v1.MaterialTier",
+        "tier": 46,
+        "name": "Serafita",
+        "level": 450,
+        "timeFactor": 2.875
+      },
+      {
+        "$typeName": "leveling.v1.MaterialTier",
+        "tier": 47,
+        "name": "Arcanita",
+        "level": 460,
+        "timeFactor": 2.9
+      },
+      {
+        "$typeName": "leveling.v1.MaterialTier",
+        "tier": 48,
+        "name": "Divinita",
+        "level": 470,
+        "timeFactor": 2.925
+      },
+      {
+        "$typeName": "leveling.v1.MaterialTier",
+        "tier": 49,
+        "name": "Eternita",
+        "level": 480,
+        "timeFactor": 2.95
+      },
+      {
+        "$typeName": "leveling.v1.MaterialTier",
+        "tier": 50,
+        "name": "Infinítio",
+        "level": 490,
+        "timeFactor": 2.975
+      },
+      {
+        "$typeName": "leveling.v1.MaterialTier",
+        "tier": 51,
+        "name": "Soberanita",
+        "level": 500,
+        "timeFactor": 3
+      }
+    ],
+    "toolTime": [
+      {
+        "$typeName": "leveling.v1.RarityValue",
+        "rarity": "comum",
+        "value": 0.95
+      },
+      {
+        "$typeName": "leveling.v1.RarityValue",
+        "rarity": "incomum",
+        "value": 0.9
+      },
+      {
+        "$typeName": "leveling.v1.RarityValue",
+        "rarity": "raro",
+        "value": 0.85
+      },
+      {
+        "$typeName": "leveling.v1.RarityValue",
+        "rarity": "super-raro",
+        "value": 0.82
+      },
+      {
+        "$typeName": "leveling.v1.RarityValue",
+        "rarity": "epico",
+        "value": 0.8
+      },
+      {
+        "$typeName": "leveling.v1.RarityValue",
+        "rarity": "lendario",
+        "value": 0.75
+      },
+      {
+        "$typeName": "leveling.v1.RarityValue",
+        "rarity": "mitico",
+        "value": 0.7
+      }
+    ],
+    "toolLuck": [
+      {
+        "$typeName": "leveling.v1.RarityValue",
+        "rarity": "comum",
+        "value": 0
+      },
+      {
+        "$typeName": "leveling.v1.RarityValue",
+        "rarity": "incomum",
+        "value": 0.1
+      },
+      {
+        "$typeName": "leveling.v1.RarityValue",
+        "rarity": "raro",
+        "value": 0.2
+      },
+      {
+        "$typeName": "leveling.v1.RarityValue",
+        "rarity": "super-raro",
+        "value": 0.27
+      },
+      {
+        "$typeName": "leveling.v1.RarityValue",
+        "rarity": "epico",
+        "value": 0.35
+      },
+      {
+        "$typeName": "leveling.v1.RarityValue",
+        "rarity": "lendario",
+        "value": 0.5
+      },
+      {
+        "$typeName": "leveling.v1.RarityValue",
+        "rarity": "mitico",
+        "value": 0.7
+      }
+    ],
+    "luckPerLevel": 0.01,
+    "maxRarity": "mitico",
+    "respawnMinSecs": 20,
+    "respawnMaxSecs": 30,
+    "luckWeights": [
+      {
+        "$typeName": "leveling.v1.RarityValue",
+        "rarity": "comum",
+        "value": 80
+      },
+      {
+        "$typeName": "leveling.v1.RarityValue",
+        "rarity": "incomum",
+        "value": 17
+      },
+      {
+        "$typeName": "leveling.v1.RarityValue",
+        "rarity": "raro",
+        "value": 2.5
+      },
+      {
+        "$typeName": "leveling.v1.RarityValue",
+        "rarity": "super-raro",
+        "value": 0.4
+      },
+      {
+        "$typeName": "leveling.v1.RarityValue",
+        "rarity": "epico",
+        "value": 0.05
+      },
+      {
+        "$typeName": "leveling.v1.RarityValue",
+        "rarity": "lendario",
+        "value": 0.002
+      },
+      {
+        "$typeName": "leveling.v1.RarityValue",
+        "rarity": "mitico",
+        "value": 0.0001
+      }
+    ],
+    "shop": [
+      {
+        "$typeName": "leveling.v1.ToolOffer",
+        "defId": "picareta-bronze",
+        "gold": "60"
+      },
+      {
+        "$typeName": "leveling.v1.ToolOffer",
+        "defId": "machado-bronze",
+        "gold": "60"
+      },
+      {
+        "$typeName": "leveling.v1.ToolOffer",
+        "defId": "foice-bronze",
+        "gold": "60"
+      },
+      {
+        "$typeName": "leveling.v1.ToolOffer",
+        "defId": "vara-bronze",
+        "gold": "60"
+      }
+    ],
+    "gapLevels": 50,
+    "toolXp": [
+      {
+        "$typeName": "leveling.v1.RarityValue",
+        "rarity": "comum",
+        "value": 0.03
+      },
+      {
+        "$typeName": "leveling.v1.RarityValue",
+        "rarity": "incomum",
+        "value": 0.04
+      },
+      {
+        "$typeName": "leveling.v1.RarityValue",
+        "rarity": "raro",
+        "value": 0.05
+      },
+      {
+        "$typeName": "leveling.v1.RarityValue",
+        "rarity": "super-raro",
+        "value": 0.06
+      },
+      {
+        "$typeName": "leveling.v1.RarityValue",
+        "rarity": "epico",
+        "value": 0.07
+      },
+      {
+        "$typeName": "leveling.v1.RarityValue",
+        "rarity": "lendario",
+        "value": 0.08
+      },
+      {
+        "$typeName": "leveling.v1.RarityValue",
+        "rarity": "mitico",
+        "value": 0.1
+      }
+    ],
+    "toolStepTime": 0.03,
+    "toolStepXp": 0.01,
+    "toolStepLuck": 0.03,
+    "hunterFreeLevels": 5,
+    "hunterMinYield": 0.5,
+    "followMax": 4,
+    "luckTop": "raro"
+  },
+  "rules": {
+    "$typeName": "leveling.v1.GameRules",
+    "maxLevel": 1000000,
+    "awakenLevel": 1,
+    "statPointsPerLevel": 5,
+    "bagCapacity": 2100,
+    "defaultStackMax": 9999,
+    "citySceneId": "cidade-seul",
+    "consumablePricePerLevel": 0.082643,
+    "consumablePricePerLevelSq": 0,
+    "goldPerKillPoly": [
+      3.4050000000000002,
+      0.30674999999999997,
+      0,
+      0
+    ],
+    "goldLevelScale": [
+      0.0454,
+      0.00409
+    ],
+    "goldPerKillMean": 75,
+    "goldUntilLevel": 50,
+    "lifeFactor": 8,
+    "beginnerAttributes": [
+      {
+        "$typeName": "leveling.v1.ClassAttribute",
+        "stat": 1,
+        "effects": [
+          {
+            "$typeName": "leveling.v1.AttributeEffect",
+            "id": "basicDamage",
+            "curve": 2,
+            "perPoint": 0.0024,
+            "half": 500,
+            "max": 0,
+            "base": 0,
+            "min": 0,
+            "cap": 0
+          },
+          {
+            "$typeName": "leveling.v1.AttributeEffect",
+            "id": "skillDamage",
+            "curve": 2,
+            "perPoint": 0.0034,
+            "half": 500,
+            "max": 0,
+            "base": 0,
+            "min": 0,
+            "cap": 0
+          }
+        ]
+      },
+      {
+        "$typeName": "leveling.v1.ClassAttribute",
+        "stat": 2,
+        "effects": [
+          {
+            "$typeName": "leveling.v1.AttributeEffect",
+            "id": "attackSpeed",
+            "curve": 3,
+            "perPoint": 0,
+            "half": 500,
+            "max": 1,
+            "base": 0,
+            "min": 0,
+            "cap": 0
+          },
+          {
+            "$typeName": "leveling.v1.AttributeEffect",
+            "id": "dodge",
+            "curve": 3,
+            "perPoint": 0,
+            "half": 600,
+            "max": 0.25,
+            "base": 0,
+            "min": 0,
+            "cap": 0
+          },
+          {
+            "$typeName": "leveling.v1.AttributeEffect",
+            "id": "damageCooldown",
+            "curve": 3,
+            "perPoint": 0,
+            "half": 500,
+            "max": 0.2,
+            "base": 0,
+            "min": 0,
+            "cap": 0
+          },
+          {
+            "$typeName": "leveling.v1.AttributeEffect",
+            "id": "rollCooldown",
+            "curve": 4,
+            "perPoint": 0,
+            "half": 400,
+            "max": 0,
+            "base": 2.4,
+            "min": 0.8,
+            "cap": 0
+          }
+        ]
+      },
+      {
+        "$typeName": "leveling.v1.ClassAttribute",
+        "stat": 7,
+        "effects": [
+          {
+            "$typeName": "leveling.v1.AttributeEffect",
+            "id": "critChance",
+            "curve": 3,
+            "perPoint": 0,
+            "half": 400,
+            "max": 0.45,
+            "base": 0,
+            "min": 0,
+            "cap": 0
+          },
+          {
+            "$typeName": "leveling.v1.AttributeEffect",
+            "id": "critDamage",
+            "curve": 1,
+            "perPoint": 0.002,
+            "half": 0,
+            "max": 0,
+            "base": 0,
+            "min": 0,
+            "cap": 0
+          },
+          {
+            "$typeName": "leveling.v1.AttributeEffect",
+            "id": "accuracy",
+            "curve": 1,
+            "perPoint": 1,
+            "half": 0,
+            "max": 0,
+            "base": 0,
+            "min": 0,
+            "cap": 0
+          }
+        ]
+      },
+      {
+        "$typeName": "leveling.v1.ClassAttribute",
+        "stat": 3,
+        "effects": [
+          {
+            "$typeName": "leveling.v1.AttributeEffect",
+            "id": "maxHp",
+            "curve": 1,
+            "perPoint": 0.0028,
+            "half": 0,
+            "max": 0,
+            "base": 0,
+            "min": 0,
+            "cap": 0
+          },
+          {
+            "$typeName": "leveling.v1.AttributeEffect",
+            "id": "hpRegen",
+            "curve": 1,
+            "perPoint": 0.00002,
+            "half": 0,
+            "max": 0,
+            "base": 0,
+            "min": 0,
+            "cap": 0.02
+          }
+        ]
+      },
+      {
+        "$typeName": "leveling.v1.ClassAttribute",
+        "stat": 6,
+        "effects": [
+          {
+            "$typeName": "leveling.v1.AttributeEffect",
+            "id": "supportPower",
+            "curve": 1,
+            "perPoint": 0.0034,
+            "half": 0,
+            "max": 0,
+            "base": 0,
+            "min": 0,
+            "cap": 0
+          },
+          {
+            "$typeName": "leveling.v1.AttributeEffect",
+            "id": "maxMana",
+            "curve": 1,
+            "perPoint": 3.5,
+            "half": 0,
+            "max": 0,
+            "base": 0,
+            "min": 0,
+            "cap": 0
+          }
+        ]
+      }
+    ],
+    "beginnerLifeByLevel": [
+      {
+        "$typeName": "leveling.v1.LifeLevel",
+        "level": 1,
+        "mult": 1
+      }
+    ],
+    "pvpRampAfterSecs": 20,
+    "pvpRampPerTenSecs": 0.25,
+    "levelShare": [
+      {
+        "$typeName": "leveling.v1.LifeLevel",
+        "level": 50,
+        "mult": 1
+      },
+      {
+        "$typeName": "leveling.v1.LifeLevel",
+        "level": 60,
+        "mult": 0.5
+      }
+    ],
+    "monsterCurves": {
+      "$typeName": "leveling.v1.MonsterStatCurves",
+      "hp": [
+        28.71429,
+        24,
+        0.12,
+        0.00857
+      ],
+      "damage": [
+        6.75,
+        1.3,
+        0,
+        0.00017
+      ],
+      "defense": [
+        6,
+        1.6
+      ],
+      "accuracy": [
+        9,
+        2.6,
+        0,
+        0
+      ],
+      "categories": [
+        {
+          "$typeName": "leveling.v1.MonsterStatMult",
+          "category": "chefe",
+          "hp": 23,
+          "damage": 2,
+          "defense": 1.6
+        },
+        {
+          "$typeName": "leveling.v1.MonsterStatMult",
+          "category": "comum",
+          "hp": 1,
+          "damage": 1,
+          "defense": 1
+        },
+        {
+          "$typeName": "leveling.v1.MonsterStatMult",
+          "category": "elite",
+          "hp": 4,
+          "damage": 1.4,
+          "defense": 1.25
+        },
+        {
+          "$typeName": "leveling.v1.MonsterStatMult",
+          "category": "forte",
+          "hp": 2,
+          "damage": 1.15,
+          "defense": 1.1
+        },
+        {
+          "$typeName": "leveling.v1.MonsterStatMult",
+          "category": "mini",
+          "hp": 10.5,
+          "damage": 1.7,
+          "defense": 1.4
+        }
+      ],
+      "damageByLevel": [
+        {
+          "$typeName": "leveling.v1.MonsterDamageLevel",
+          "level": 10,
+          "mult": 1
+        },
+        {
+          "$typeName": "leveling.v1.MonsterDamageLevel",
+          "level": 20,
+          "mult": 1.85
+        },
+        {
+          "$typeName": "leveling.v1.MonsterDamageLevel",
+          "level": 30,
+          "mult": 3.22
+        },
+        {
+          "$typeName": "leveling.v1.MonsterDamageLevel",
+          "level": 40,
+          "mult": 3.37
+        },
+        {
+          "$typeName": "leveling.v1.MonsterDamageLevel",
+          "level": 50,
+          "mult": 3.34
+        },
+        {
+          "$typeName": "leveling.v1.MonsterDamageLevel",
+          "level": 60,
+          "mult": 3.49
+        },
+        {
+          "$typeName": "leveling.v1.MonsterDamageLevel",
+          "level": 80,
+          "mult": 3.79
+        },
+        {
+          "$typeName": "leveling.v1.MonsterDamageLevel",
+          "level": 100,
+          "mult": 3.9
+        },
+        {
+          "$typeName": "leveling.v1.MonsterDamageLevel",
+          "level": 130,
+          "mult": 3.98
+        },
+        {
+          "$typeName": "leveling.v1.MonsterDamageLevel",
+          "level": 160,
+          "mult": 3.88
+        },
+        {
+          "$typeName": "leveling.v1.MonsterDamageLevel",
+          "level": 200,
+          "mult": 4.17
+        },
+        {
+          "$typeName": "leveling.v1.MonsterDamageLevel",
+          "level": 250,
+          "mult": 3.9
+        },
+        {
+          "$typeName": "leveling.v1.MonsterDamageLevel",
+          "level": 300,
+          "mult": 3.99
+        },
+        {
+          "$typeName": "leveling.v1.MonsterDamageLevel",
+          "level": 350,
+          "mult": 4
+        }
+      ],
+      "champion": {
+        "$typeName": "leveling.v1.MonsterStatMult",
+        "category": "elite",
+        "hp": 4,
+        "damage": 1.4,
+        "defense": 1.25
+      }
+    },
+    "caps": {
+      "$typeName": "leveling.v1.CombatCaps",
+      "critChanceMax": 0.75,
+      "critKnee": 0.35,
+      "critAfter": 0.5,
+      "critDamageMax": 3,
+      "dodgeMax": 0.25,
+      "reductionMax": 0.75,
+      "penetrationMax": 0.9,
+      "reductionMaxPvp": 0.68
+    },
+    "xpBelowLevel": {
+      "$typeName": "leveling.v1.XpBelowLevelRule",
+      "noLoss": 10,
+      "fullLoss": 50,
+      "minimum": 0.1,
+      "until": 500
+    }
+  },
+  "subclassRules": {
+    "$typeName": "leveling.v1.SubclassRules",
+    "level": 50,
+    "changeGold": "75000",
+    "staffOnly": false
+  }
+}

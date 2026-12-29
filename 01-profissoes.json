@@ -1,0 +1,836 @@
+[
+  {
+    "$typeName": "leveling.v1.ProfessionDef",
+    "id": "ferreiro",
+    "name": "Ferreiro",
+    "station": "forja",
+    "milestones": [
+      {
+        "$typeName": "leveling.v1.ProfessionDef.Milestone",
+        "level": 20,
+        "text": "2% de chance de economizar 1 unidade do material principal"
+      },
+      {
+        "$typeName": "leveling.v1.ProfessionDef.Milestone",
+        "level": 30,
+        "text": "+5% de economia (7%)"
+      },
+      {
+        "$typeName": "leveling.v1.ProfessionDef.Milestone",
+        "level": 50,
+        "text": "Título \"Ferreiro Oficial\""
+      },
+      {
+        "$typeName": "leveling.v1.ProfessionDef.Milestone",
+        "level": 60,
+        "text": "+3% de economia (10%)"
+      },
+      {
+        "$typeName": "leveling.v1.ProfessionDef.Milestone",
+        "level": 75,
+        "text": "+5% de economia (15%) e obra-prima mais fácil (+2 pontos)"
+      },
+      {
+        "$typeName": "leveling.v1.ProfessionDef.Milestone",
+        "level": 100,
+        "text": "Título \"Mestre Ferreiro\", +3 de obra-prima e 20% de economia"
+      }
+    ],
+    "repeat": {
+      "$typeName": "leveling.v1.ProfessionDef.Repeat",
+      "from": 200,
+      "every": 100,
+      "masterpiece": 0.5,
+      "masterpieceMax": 5,
+      "luck": 0,
+      "luckMax": 0,
+      "title": "Grão-Mestre Ferreiro"
+    }
+  },
+  {
+    "$typeName": "leveling.v1.ProfessionDef",
+    "id": "cozinheiro",
+    "name": "Cozinheiro",
+    "station": "cozinha",
+    "milestones": [
+      {
+        "$typeName": "leveling.v1.ProfessionDef.Milestone",
+        "level": 20,
+        "text": "2% de chance de economizar 1 unidade do material principal"
+      },
+      {
+        "$typeName": "leveling.v1.ProfessionDef.Milestone",
+        "level": 30,
+        "text": "+5% de economia (7%)"
+      },
+      {
+        "$typeName": "leveling.v1.ProfessionDef.Milestone",
+        "level": 40,
+        "text": "2º prato ativo"
+      },
+      {
+        "$typeName": "leveling.v1.ProfessionDef.Milestone",
+        "level": 50,
+        "text": "Título \"Cozinheiro Oficial\""
+      },
+      {
+        "$typeName": "leveling.v1.ProfessionDef.Milestone",
+        "level": 60,
+        "text": "+3% de economia (10%)"
+      },
+      {
+        "$typeName": "leveling.v1.ProfessionDef.Milestone",
+        "level": 75,
+        "text": "+5% de economia (15%) e +2% de chance de sair o dobro"
+      },
+      {
+        "$typeName": "leveling.v1.ProfessionDef.Milestone",
+        "level": 80,
+        "text": "3º prato ativo"
+      },
+      {
+        "$typeName": "leveling.v1.ProfessionDef.Milestone",
+        "level": 100,
+        "text": "Título \"Mestre Cozinheiro\", +3% de chance de sair o dobro e 20% de economia"
+      }
+    ],
+    "repeat": {
+      "$typeName": "leveling.v1.ProfessionDef.Repeat",
+      "from": 200,
+      "every": 100,
+      "masterpiece": 0.5,
+      "masterpieceMax": 5,
+      "luck": 0,
+      "luckMax": 0,
+      "title": "Grão-Mestre Cozinheiro"
+    }
+  },
+  {
+    "$typeName": "leveling.v1.ProfessionDef",
+    "id": "pesca",
+    "name": "Pesca",
+    "station": "",
+    "milestones": [
+      {
+        "$typeName": "leveling.v1.ProfessionDef.Milestone",
+        "level": 25,
+        "text": "+5% de chance de 1 peixe a mais · 5% mais rápido"
+      },
+      {
+        "$typeName": "leveling.v1.ProfessionDef.Milestone",
+        "level": 50,
+        "text": "+5% de chance de 1 peixe a mais · +10% de sorte na raridade · Título \"Pescador Experiente\""
+      },
+      {
+        "$typeName": "leveling.v1.ProfessionDef.Milestone",
+        "level": 75,
+        "text": "+5% de chance de 1 peixe a mais · 5% mais rápido (10%)"
+      },
+      {
+        "$typeName": "leveling.v1.ProfessionDef.Milestone",
+        "level": 100,
+        "text": "+10% de chance de 1 peixe a mais · +15% de sorte na raridade · Título \"Mestre Pescador\""
+      }
+    ],
+    "gathering": {
+      "$typeName": "leveling.v1.ProfessionDef.Gathering",
+      "extraUnitPerLevel": 0.005,
+      "extraUnitMax": 0.5,
+      "milestones": [
+        {
+          "$typeName": "leveling.v1.ProfessionDef.Gathering.Milestone",
+          "level": 25,
+          "material": "",
+          "chance": 0.05
+        },
+        {
+          "$typeName": "leveling.v1.ProfessionDef.Gathering.Milestone",
+          "level": 50,
+          "material": "",
+          "chance": 0.05
+        },
+        {
+          "$typeName": "leveling.v1.ProfessionDef.Gathering.Milestone",
+          "level": 75,
+          "material": "",
+          "chance": 0.05
+        },
+        {
+          "$typeName": "leveling.v1.ProfessionDef.Gathering.Milestone",
+          "level": 100,
+          "material": "",
+          "chance": 0.1
+        }
+      ],
+      "secondsByGap": [
+        8,
+        7.816043853692195,
+        7.636317690354942,
+        7.460724243567466,
+        7.28916848350348,
+        7.12155756550178,
+        6.957800779819417,
+        6.797809502540289,
+        6.6414971476125535,
+        6.4887791199889175,
+        6.3395727698444535,
+        6.193797347847144,
+        6.051373961456961,
+        5.912225532229834,
+        5.776276754103382,
+        5.6434540526418555,
+        5.51368554521821,
+        5.386901002111786,
+        5.26303180850052,
+        5.142010927327125,
+        5.02377286301916,
+        4.908253626043319,
+        4.7953906982747885,
+        4.685122999162923,
+        4.577390852674914,
+        4.47213595499958,
+        4.369301342993792,
+        4.26883136335446,
+        4.1706716424993875,
+        4.074769057140709,
+        3.9810717055349727,
+        3.889528879394316,
+        3.800091036443529,
+        3.712709773608156,
+        3.627337800819121,
+        3.5439289154197073,
+        3.462437977161031,
+        3.382820883772489,
+        3.3050345470939453,
+        3.22903686975675,
+        3.1547867224009662,
+        3.0822439214164774,
+        3.0113692071959233,
+        2.942124222887704,
+        2.8744714936375457,
+        2.8083744063073954,
+        2.743797189660673,
+        2.680704895003153,
+        2.6190633772689966,
+        2.558839276541708,
+        2.5
+      ]
+    },
+    "repeat": {
+      "$typeName": "leveling.v1.ProfessionDef.Repeat",
+      "from": 200,
+      "every": 100,
+      "masterpiece": 0,
+      "masterpieceMax": 0,
+      "luck": 0.02,
+      "luckMax": 0.2,
+      "title": "Grão-Mestre Pescador"
+    }
+  },
+  {
+    "$typeName": "leveling.v1.ProfessionDef",
+    "id": "herbalismo",
+    "name": "Herbalismo",
+    "station": "",
+    "milestones": [
+      {
+        "$typeName": "leveling.v1.ProfessionDef.Milestone",
+        "level": 25,
+        "text": "+10% de chance de fibra silvestre · 5% mais rápido"
+      },
+      {
+        "$typeName": "leveling.v1.ProfessionDef.Milestone",
+        "level": 50,
+        "text": "+5% de chance de 1 unidade a mais · +10% de sorte na raridade · Título \"Herbalista Experiente\""
+      },
+      {
+        "$typeName": "leveling.v1.ProfessionDef.Milestone",
+        "level": 75,
+        "text": "+15% de chance de fibra silvestre · 5% mais rápido (10%)"
+      },
+      {
+        "$typeName": "leveling.v1.ProfessionDef.Milestone",
+        "level": 100,
+        "text": "+10% de chance de 1 unidade a mais · +15% de sorte na raridade · Título \"Mestre Herbalista\""
+      }
+    ],
+    "gathering": {
+      "$typeName": "leveling.v1.ProfessionDef.Gathering",
+      "extraUnitPerLevel": 0.005,
+      "extraUnitMax": 0.5,
+      "milestones": [
+        {
+          "$typeName": "leveling.v1.ProfessionDef.Gathering.Milestone",
+          "level": 25,
+          "material": "fibra-silvestre",
+          "chance": 0.1
+        },
+        {
+          "$typeName": "leveling.v1.ProfessionDef.Gathering.Milestone",
+          "level": 50,
+          "material": "",
+          "chance": 0.05
+        },
+        {
+          "$typeName": "leveling.v1.ProfessionDef.Gathering.Milestone",
+          "level": 75,
+          "material": "fibra-silvestre",
+          "chance": 0.15
+        },
+        {
+          "$typeName": "leveling.v1.ProfessionDef.Gathering.Milestone",
+          "level": 100,
+          "material": "",
+          "chance": 0.1
+        }
+      ],
+      "secondsByGap": [
+        6.8,
+        6.6436372756383655,
+        6.4908700368017005,
+        6.341615607032345,
+        6.195793210977958,
+        6.0533239306765125,
+        5.914130662846504,
+        5.778138077159245,
+        5.6452725754706705,
+        5.51546225199058,
+        5.388636854367785,
+        5.264727745670072,
+        5.143667867238417,
+        5.025391702395359,
+        4.909835240987874,
+        4.796935944745577,
+        4.686632713435478,
+        4.578865851795018,
+        4.473577037225442,
+        4.370709288228056,
+        4.2702069335662864,
+        4.1720155821368206,
+        4.07608209353357,
+        3.9823545492884844,
+        3.8907822247736767,
+        3.8013155617496426,
+        3.7139061415447228,
+        3.6285066588512906,
+        3.5450708961244795,
+        3.4635536985696023,
+        3.3839109497047266,
+        3.3060995474851684,
+        3.230077380977,
+        3.1558033075669325,
+        3.083237130696253,
+        3.0123395781067512,
+        2.9430722805868763,
+        2.8753977512066156,
+        2.8092793650298535,
+        2.7446813392932374,
+        2.681568714040821,
+        2.6199073332040057,
+        2.5596638261165348,
+        2.5008055894545484,
+        2.443300769591914,
+        2.387118245361286,
+        2.332227611211572,
+        2.27859916075268,
+        2.226203870678647,
+        2.175013385060452,
+        2.125
+      ]
+    },
+    "repeat": {
+      "$typeName": "leveling.v1.ProfessionDef.Repeat",
+      "from": 200,
+      "every": 100,
+      "masterpiece": 0,
+      "masterpieceMax": 0,
+      "luck": 0.02,
+      "luckMax": 0.2,
+      "title": "Grão-Mestre Herbalista"
+    }
+  },
+  {
+    "$typeName": "leveling.v1.ProfessionDef",
+    "id": "artesao",
+    "name": "Artesão",
+    "station": "bancada",
+    "milestones": [
+      {
+        "$typeName": "leveling.v1.ProfessionDef.Milestone",
+        "level": 20,
+        "text": "2% de chance de economizar 1 unidade do material principal"
+      },
+      {
+        "$typeName": "leveling.v1.ProfessionDef.Milestone",
+        "level": 30,
+        "text": "+5% de economia (7%)"
+      },
+      {
+        "$typeName": "leveling.v1.ProfessionDef.Milestone",
+        "level": 50,
+        "text": "Título \"Artesão Oficial\""
+      },
+      {
+        "$typeName": "leveling.v1.ProfessionDef.Milestone",
+        "level": 60,
+        "text": "+3% de economia (10%)"
+      },
+      {
+        "$typeName": "leveling.v1.ProfessionDef.Milestone",
+        "level": 75,
+        "text": "+5% de economia (15%) e obra-prima mais fácil (+2 pontos)"
+      },
+      {
+        "$typeName": "leveling.v1.ProfessionDef.Milestone",
+        "level": 100,
+        "text": "Título \"Mestre Artesão\", +3 de obra-prima e 20% de economia"
+      }
+    ],
+    "repeat": {
+      "$typeName": "leveling.v1.ProfessionDef.Repeat",
+      "from": 200,
+      "every": 100,
+      "masterpiece": 0.5,
+      "masterpieceMax": 5,
+      "luck": 0,
+      "luckMax": 0,
+      "title": "Grão-Mestre Artesão"
+    }
+  },
+  {
+    "$typeName": "leveling.v1.ProfessionDef",
+    "id": "alquimista",
+    "name": "Alquimista",
+    "station": "alquimia",
+    "milestones": [
+      {
+        "$typeName": "leveling.v1.ProfessionDef.Milestone",
+        "level": 20,
+        "text": "2% de chance de economizar 1 unidade do material principal"
+      },
+      {
+        "$typeName": "leveling.v1.ProfessionDef.Milestone",
+        "level": 30,
+        "text": "+5% de economia (7%)"
+      },
+      {
+        "$typeName": "leveling.v1.ProfessionDef.Milestone",
+        "level": 50,
+        "text": "Título \"Alquimista Oficial\""
+      },
+      {
+        "$typeName": "leveling.v1.ProfessionDef.Milestone",
+        "level": 60,
+        "text": "+3% de economia (10%) · 2º elixir ativo"
+      },
+      {
+        "$typeName": "leveling.v1.ProfessionDef.Milestone",
+        "level": 75,
+        "text": "+5% de economia (15%) e +2% de chance de sair o dobro"
+      },
+      {
+        "$typeName": "leveling.v1.ProfessionDef.Milestone",
+        "level": 100,
+        "text": "Título \"Mestre Alquimista\", +3% de chance de sair o dobro e 20% de economia"
+      }
+    ],
+    "repeat": {
+      "$typeName": "leveling.v1.ProfessionDef.Repeat",
+      "from": 200,
+      "every": 100,
+      "masterpiece": 0.5,
+      "masterpieceMax": 5,
+      "luck": 0,
+      "luckMax": 0,
+      "title": "Grão-Mestre Alquimista"
+    }
+  },
+  {
+    "$typeName": "leveling.v1.ProfessionDef",
+    "id": "mineracao",
+    "name": "Mineração",
+    "station": "",
+    "milestones": [
+      {
+        "$typeName": "leveling.v1.ProfessionDef.Milestone",
+        "level": 25,
+        "text": "+2% de chance de gema bruta · 5% mais rápido"
+      },
+      {
+        "$typeName": "leveling.v1.ProfessionDef.Milestone",
+        "level": 50,
+        "text": "+25% de chance de pedra · +10% de sorte na raridade · Título \"Minerador Experiente\""
+      },
+      {
+        "$typeName": "leveling.v1.ProfessionDef.Milestone",
+        "level": 75,
+        "text": "+3% de chance de gema bruta · 5% mais rápido (10%)"
+      },
+      {
+        "$typeName": "leveling.v1.ProfessionDef.Milestone",
+        "level": 100,
+        "text": "+10% de chance de 1 unidade a mais · +15% de sorte na raridade · Título \"Mestre Minerador\""
+      }
+    ],
+    "gathering": {
+      "$typeName": "leveling.v1.ProfessionDef.Gathering",
+      "extraUnitPerLevel": 0.005,
+      "extraUnitMax": 0.5,
+      "milestones": [
+        {
+          "$typeName": "leveling.v1.ProfessionDef.Gathering.Milestone",
+          "level": 25,
+          "material": "gema-bruta",
+          "chance": 0.02
+        },
+        {
+          "$typeName": "leveling.v1.ProfessionDef.Gathering.Milestone",
+          "level": 50,
+          "material": "pedra",
+          "chance": 0.25
+        },
+        {
+          "$typeName": "leveling.v1.ProfessionDef.Gathering.Milestone",
+          "level": 75,
+          "material": "gema-bruta",
+          "chance": 0.03
+        },
+        {
+          "$typeName": "leveling.v1.ProfessionDef.Gathering.Milestone",
+          "level": 100,
+          "material": "",
+          "chance": 0.1
+        }
+      ],
+      "secondsByGap": [
+        8.8,
+        8.597648239061416,
+        8.399949459390436,
+        8.206796667924213,
+        8.018085331853829,
+        7.833713322051959,
+        7.653580857801359,
+        7.477590452794319,
+        7.305646862373809,
+        7.13765703198781,
+        6.973530046828899,
+        6.813177082631859,
+        6.656511357602658,
+        6.503448085452818,
+        6.353904429513721,
+        6.207799457906042,
+        6.065054099740031,
+        5.925591102322965,
+        5.789334989350572,
+        5.656212020059838,
+        5.526150149321077,
+        5.399078988647651,
+        5.274929768102267,
+        5.153635299079215,
+        5.035129937942406,
+        4.919349550499538,
+        4.806231477293172,
+        4.695714499689906,
+        4.587738806749327,
+        4.482245962854781,
+        4.379178876088471,
+        4.278481767333748,
+        4.180100140087882,
+        4.083980750968972,
+        3.9900715809010334,
+        3.8983218069616785,
+        3.8086817748771344,
+        3.721102972149738,
+        3.63553800180334,
+        3.551940556732425,
+        3.4702653946410633,
+        3.3904683135581255,
+        3.312506127915516,
+        3.2363366451764746,
+        3.1619186430013007,
+        3.0892118469381353,
+        3.018176908626741,
+        2.9487753845034685,
+        2.8809697149958966,
+        2.814723204195879,
+        2.75
+      ]
+    },
+    "repeat": {
+      "$typeName": "leveling.v1.ProfessionDef.Repeat",
+      "from": 200,
+      "every": 100,
+      "masterpiece": 0,
+      "masterpieceMax": 0,
+      "luck": 0.02,
+      "luckMax": 0.2,
+      "title": "Grão-Mestre Minerador"
+    }
+  },
+  {
+    "$typeName": "leveling.v1.ProfessionDef",
+    "id": "lenhador",
+    "name": "Lenhador",
+    "station": "",
+    "milestones": [
+      {
+        "$typeName": "leveling.v1.ProfessionDef.Milestone",
+        "level": 25,
+        "text": "+10% de chance de resina · 5% mais rápido"
+      },
+      {
+        "$typeName": "leveling.v1.ProfessionDef.Milestone",
+        "level": 50,
+        "text": "+5% de chance de 1 unidade a mais · +10% de sorte na raridade · Título \"Lenhador Experiente\""
+      },
+      {
+        "$typeName": "leveling.v1.ProfessionDef.Milestone",
+        "level": 75,
+        "text": "+15% de chance de resina · 5% mais rápido (10%)"
+      },
+      {
+        "$typeName": "leveling.v1.ProfessionDef.Milestone",
+        "level": 100,
+        "text": "+10% de chance de 1 unidade a mais · +15% de sorte na raridade · Título \"Mestre Lenhador\""
+      }
+    ],
+    "gathering": {
+      "$typeName": "leveling.v1.ProfessionDef.Gathering",
+      "extraUnitPerLevel": 0.005,
+      "extraUnitMax": 0.5,
+      "milestones": [
+        {
+          "$typeName": "leveling.v1.ProfessionDef.Gathering.Milestone",
+          "level": 25,
+          "material": "resina",
+          "chance": 0.1
+        },
+        {
+          "$typeName": "leveling.v1.ProfessionDef.Gathering.Milestone",
+          "level": 50,
+          "material": "",
+          "chance": 0.05
+        },
+        {
+          "$typeName": "leveling.v1.ProfessionDef.Gathering.Milestone",
+          "level": 75,
+          "material": "resina",
+          "chance": 0.15
+        },
+        {
+          "$typeName": "leveling.v1.ProfessionDef.Gathering.Milestone",
+          "level": 100,
+          "material": "",
+          "chance": 0.1
+        }
+      ],
+      "secondsByGap": [
+        9.6,
+        9.379252624430633,
+        9.16358122842593,
+        8.952869092280958,
+        8.747002180204175,
+        8.545869078602136,
+        8.3493609357833,
+        8.157371403048346,
+        7.969796577135064,
+        7.786534943986701,
+        7.607487323813344,
+        7.432556817416573,
+        7.261648753748353,
+        7.0946706386758,
+        6.931532104924058,
+        6.772144863170227,
+        6.616422654261852,
+        6.464281202534143,
+        6.315638170200623,
+        6.17041311279255,
+        6.028527435622992,
+        5.889904351251983,
+        5.754468837929746,
+        5.622147598995507,
+        5.492869023209897,
+        5.366563145999495,
+        5.24316161159255,
+        5.122597636025351,
+        5.004805970999265,
+        4.8897228685688505,
+        4.777286046641967,
+        4.667434655273179,
+        4.560109243732235,
+        4.455251728329787,
+        4.352805360982945,
+        4.252714698503649,
+        4.154925572593237,
+        4.059385060526987,
+        3.966041456512734,
+        3.8748442437081,
+        3.7857440668811595,
+        3.6986927056997727,
+        3.6136430486351077,
+        3.5305490674652447,
+        3.4493657923650547,
+        3.3700492875688743,
+        3.2925566275928078,
+        3.2168458740037833,
+        3.1428760527227957,
+        3.0706071318500494,
+        3
+      ]
+    },
+    "repeat": {
+      "$typeName": "leveling.v1.ProfessionDef.Repeat",
+      "from": 200,
+      "every": 100,
+      "masterpiece": 0,
+      "masterpieceMax": 0,
+      "luck": 0.02,
+      "luckMax": 0.2,
+      "title": "Grão-Mestre Lenhador"
+    }
+  },
+  {
+    "$typeName": "leveling.v1.ProfessionDef",
+    "id": "alfaiate",
+    "name": "Alfaiate",
+    "station": "tear",
+    "milestones": [
+      {
+        "$typeName": "leveling.v1.ProfessionDef.Milestone",
+        "level": 20,
+        "text": "2% de chance de economizar 1 unidade do material principal"
+      },
+      {
+        "$typeName": "leveling.v1.ProfessionDef.Milestone",
+        "level": 30,
+        "text": "+5% de economia (7%)"
+      },
+      {
+        "$typeName": "leveling.v1.ProfessionDef.Milestone",
+        "level": 50,
+        "text": "Título \"Alfaiate Oficial\""
+      },
+      {
+        "$typeName": "leveling.v1.ProfessionDef.Milestone",
+        "level": 60,
+        "text": "+3% de economia (10%)"
+      },
+      {
+        "$typeName": "leveling.v1.ProfessionDef.Milestone",
+        "level": 75,
+        "text": "+5% de economia (15%) e obra-prima mais fácil (+2 pontos)"
+      },
+      {
+        "$typeName": "leveling.v1.ProfessionDef.Milestone",
+        "level": 100,
+        "text": "Título \"Mestre Alfaiate\", +3 de obra-prima e 20% de economia"
+      }
+    ],
+    "repeat": {
+      "$typeName": "leveling.v1.ProfessionDef.Repeat",
+      "from": 200,
+      "every": 100,
+      "masterpiece": 0.5,
+      "masterpieceMax": 5,
+      "luck": 0,
+      "luckMax": 0,
+      "title": "Grão-Mestre Alfaiate"
+    }
+  },
+  {
+    "$typeName": "leveling.v1.ProfessionDef",
+    "id": "joalheiro",
+    "name": "Joalheiro",
+    "station": "joalheria",
+    "milestones": [
+      {
+        "$typeName": "leveling.v1.ProfessionDef.Milestone",
+        "level": 20,
+        "text": "2% de chance de economizar 1 unidade do material principal"
+      },
+      {
+        "$typeName": "leveling.v1.ProfessionDef.Milestone",
+        "level": 30,
+        "text": "+5% de economia (7%)"
+      },
+      {
+        "$typeName": "leveling.v1.ProfessionDef.Milestone",
+        "level": 50,
+        "text": "Título \"Joalheiro Oficial\""
+      },
+      {
+        "$typeName": "leveling.v1.ProfessionDef.Milestone",
+        "level": 60,
+        "text": "+3% de economia (10%)"
+      },
+      {
+        "$typeName": "leveling.v1.ProfessionDef.Milestone",
+        "level": 75,
+        "text": "+5% de economia (15%) e obra-prima mais fácil (+2 pontos)"
+      },
+      {
+        "$typeName": "leveling.v1.ProfessionDef.Milestone",
+        "level": 100,
+        "text": "Título \"Mestre Joalheiro\", +3 de obra-prima e 20% de economia"
+      }
+    ],
+    "repeat": {
+      "$typeName": "leveling.v1.ProfessionDef.Repeat",
+      "from": 200,
+      "every": 100,
+      "masterpiece": 0.5,
+      "masterpieceMax": 5,
+      "luck": 0,
+      "luckMax": 0,
+      "title": "Grão-Mestre Joalheiro"
+    }
+  },
+  {
+    "$typeName": "leveling.v1.ProfessionDef",
+    "id": "encantador",
+    "name": "Encantador",
+    "station": "altar",
+    "milestones": [
+      {
+        "$typeName": "leveling.v1.ProfessionDef.Milestone",
+        "level": 20,
+        "text": "2% de chance de economizar 1 unidade do material principal"
+      },
+      {
+        "$typeName": "leveling.v1.ProfessionDef.Milestone",
+        "level": 30,
+        "text": "+5% de economia (7%)"
+      },
+      {
+        "$typeName": "leveling.v1.ProfessionDef.Milestone",
+        "level": 50,
+        "text": "Título \"Encantador Oficial\""
+      },
+      {
+        "$typeName": "leveling.v1.ProfessionDef.Milestone",
+        "level": 60,
+        "text": "+3% de economia (10%)"
+      },
+      {
+        "$typeName": "leveling.v1.ProfessionDef.Milestone",
+        "level": 75,
+        "text": "+5% de economia (15%) e +2% de chance de sair o dobro"
+      },
+      {
+        "$typeName": "leveling.v1.ProfessionDef.Milestone",
+        "level": 100,
+        "text": "Título \"Mestre Encantador\", +3% de chance de sair o dobro e 20% de economia"
+      }
+    ],
+    "repeat": {
+      "$typeName": "leveling.v1.ProfessionDef.Repeat",
+      "from": 200,
+      "every": 100,
+      "masterpiece": 0.5,
+      "masterpieceMax": 5,
+      "luck": 0,
+      "luckMax": 0,
+      "title": "Grão-Mestre Encantador"
+    }
+  }
+]
